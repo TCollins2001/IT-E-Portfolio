@@ -5,25 +5,25 @@ Hands-on IT homelab projects demonstrating skills in Windows Server, Active Dire
 
 ### 1. Active Directory HomeLab
 
-Technologies: 
+Technologies: Active Directory, Windows Server 2025, UTM.
 
-Description: 
+Description: Built and configured a simulated Windows domain environment, including user administration, security groups, shared folder permissions, and Group Policy.
 
 View Project: 
 
 ### 2. Cisco Network Troubleshooting HomeLab
 
-Technologies: 
+Technologies: osTicket, Docker, MariaDB, Mailpit.
 
-Description: 
+Description: Deployed and configured a self-hosted IT help desk environment to simulate ticket creation, management, and IT support workflows.
 
 View Project: 
 
 ### 3. Help Desk Ticketing System HomeLab
 
-Technologies: 
+Technologies: Cisco Packet Tracer, DHCP, DNS, Networking.
 
-Description: 
+Description: Designed and configured a simulated business network, including router interfaces, DHCP address pools, DNS records, and network connectivity.
 
 View Project: 
 
